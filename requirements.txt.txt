@@ -1,0 +1,38 @@
+Here's a complete requirements.txt for your Rising Waters project.
+
+Save this as requirements.txt in your project's root folder.
+
+Flask==3.1.1
+pandas==2.3.1
+numpy==2.3.1
+scikit-learn==1.7.0
+xgboost==3.0.2
+matplotlib==3.10.3
+seaborn==0.13.2
+joblib==1.5.1
+openpyxl==3.1.5
+scipy==1.16.0
+Alternative (Without Version Numbers)
+
+If you don't want to lock package versions, use this simpler version:
+
+Flask
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+joblib
+openpyxl
+scipy
+Install All Dependencies
+
+Run the following command in your project folder:
+
+pip install -r requirements.txt
+Verify Installation
+
+To check that everything is installed correctly:
+
+python -c "import flask,pandas,numpy,sklearn,xgboost,matplotlib,seaborn,joblib,openpyxl; print('All packages installed successfully!')"
