@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rising Waters | Flood Prediction</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            overflow-x:hidden;
+        }
+
+        /* Navbar */
+
+        .navbar{
+            background:#0d6efd;
+        }
+
+        .navbar-brand{
+            color:white !important;
+            font-weight:bold;
+            font-size:28px;
+        }
+
+        .nav-link{
+            color:white !important;
+            margin-left:20px;
+        }
+
+        .nav-link:hover{
+            color:#ffd54f !important;
+        }
+
+        /* Hero */
+
+        .hero{
+
+            height:100vh;
+
+            background:linear-gradient(rgba(0,0,0,.55),
+            rgba(0,0,0,.55)),
+            url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=80');
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+
+            color:white;
+
+        }
+
+        .hero h1{
+
+            font-size:65px;
+            font-weight:bold;
+
+        }
+
+        .hero p{
+
+            font-size:22px;
+            margin-top:20px;
+
+        }
+
+        .btn-custom{
+
+            background:#ffc107;
+            color:black;
+            font-weight:bold;
+            border:none;
+
+            padding:15px 35px;
+
+            margin-top:25px;
+
+        }
+
+        .btn-custom:hover{
+
+            background:white;
+
+        }
+
+        /* Cards */
+
+        .section-title{
+
+            text-align:center;
+            margin-top:80px;
+            margin-bottom:50px;
+
+        }
+
+        .feature-card{
+
+            border:none;
+
+            box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+            transition:.4s;
+
+        }
+
+        .feature-card:hover{
+
+            transform:translateY(-10px);
+
+        }
+
+        .feature-card i{
+
+            color:#0d6efd;
+
+            font-size:55px;
+
+            margin-bottom:20px;
+
+        }
+
+        /* About */
+
+        .about{
+
+            padding:80px 0;
+
+            background:#f5f7fa;
+
+        }
+
+        /* Footer */
+
+        footer{
+
+            background:#0d6efd;
+
+            color:white;
+
+            padding:30px;
+
+            text-align:center;
+
+            margin-top:60px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">
+🌊 Rising Waters
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/predict">Predict</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="/contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+
+<h1>RISING WATERS</h1>
+
+<p>
+
+Machine Learning Based Flood Prediction System
+
+</p>
+
+<a href="/predict" class="btn btn-custom">
+
+Predict Flood
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Features -->
+
+<div class="container">
+
+<h2 class="section-title">
+
+Project Features
+
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+
+<div class="card feature-card p-4 text-center">
+
+<i class="fa-solid fa-cloud-rain"></i>
+
+<h4>Weather Analysis</h4>
+
+<p>
+
+Uses rainfall and climate data.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card feature-card p-4 text-center">
+
+<i class="fa-solid fa-brain"></i>
+
+<h4>Machine Learning</h4>
+
+<p>
+
+Decision Tree, Random Forest,
+KNN & XGBoost
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card feature-card p-4 text-center">
+
+<i class="fa-solid fa-bell"></i>
+
+<h4>Early Warning</h4>
+
+<p>
+
+Predicts flood risk before disaster.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-3">
+
+<div class="card feature-card p-4 text-center">
+
+<i class="fa-solid fa-cloud"></i>
+
+<h4>IBM Cloud Ready</h4>
+
+<p>
+
+Ready for cloud deployment.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- About -->
+
+<section class="about">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<img src="https://images.unsplash.com/photo-1527489377706-5bf97e608852?auto=format&fit=crop&w=900&q=80"
+class="img-fluid rounded">
+
+</div>
+
+<div class="col-lg-6">
+
+<h2>
+
+About Project
+
+</h2>
+
+<p>
+
+Floods are one of the most destructive natural disasters.
+
+This project uses Machine Learning techniques
+to predict whether flooding is likely to occur
+based on weather conditions and rainfall.
+
+</p>
+
+<ul>
+
+<li>Historical Rainfall Analysis</li>
+
+<li>Weather Prediction</li>
+
+<li>Flood Risk Classification</li>
+
+<li>Real-Time Prediction</li>
+
+<li>Flask Web Application</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<h4>Rising Waters</h4>
+
+<p>
+
+Machine Learning Based Flood Prediction
+
+</p>
+
+<p>
+
+Developed using Python • Flask • XGBoost • IBM Cloud
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

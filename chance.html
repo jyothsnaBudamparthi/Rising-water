@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Flood Alert</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+body{
+
+    margin:0;
+    padding:0;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(135deg,#d00000,#ff6b6b);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.container-box{
+
+    width:700px;
+
+    background:white;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:50px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.icon{
+
+    font-size:90px;
+
+    color:red;
+
+    animation:blink 1s infinite;
+
+}
+
+@keyframes blink{
+
+0%{opacity:1;}
+
+50%{opacity:.3;}
+
+100%{opacity:1;}
+
+}
+
+h1{
+
+    color:red;
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+}
+
+p{
+
+    font-size:20px;
+
+    margin-top:20px;
+
+}
+
+ul{
+
+    text-align:left;
+
+    margin-top:25px;
+
+    font-size:18px;
+
+}
+
+.btn-home{
+
+    margin-top:35px;
+
+    padding:12px 30px;
+
+    font-size:18px;
+
+    border-radius:8px;
+
+}
+
+.btn-predict{
+
+    margin-top:35px;
+
+    padding:12px 30px;
+
+    font-size:18px;
+
+    border-radius:8px;
+
+    margin-left:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container-box">
+
+<i class="fa-solid fa-triangle-exclamation icon"></i>
+
+<h1>⚠ FLOOD ALERT ⚠</h1>
+
+<h3 class="text-danger">
+
+High Probability of Flood Detected
+
+</h3>
+
+<p>
+
+The Machine Learning model predicts that the
+current weather conditions indicate a
+<strong>high risk of flooding</strong>.
+
+Please take precautionary measures immediately.
+
+</p>
+
+<h4 class="mt-4">
+
+Recommended Safety Measures
+
+</h4>
+
+<ul>
+
+<li>✔ Stay updated with official weather alerts.</li>
+
+<li>✔ Move to higher ground if required.</li>
+
+<li>✔ Keep emergency supplies ready.</li>
+
+<li>✔ Avoid crossing flooded roads.</li>
+
+<li>✔ Follow evacuation instructions from authorities.</li>
+
+</ul>
+
+<a href="/" class="btn btn-primary btn-home">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+<a href="/predict" class="btn btn-danger btn-predict">
+
+<i class="fa-solid fa-rotate-right"></i>
+
+Predict Again
+
+</a>
+
+</div>
+
+</body>
+
+</html>
